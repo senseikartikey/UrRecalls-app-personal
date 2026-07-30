@@ -1,0 +1,9 @@
+package/
+*.zip
+token.json
+local.env
+cred.json
+__pycache__
+venv/
+.qodo
+venv/

@@ -1,0 +1,5 @@
+2025-04-03 18:23:44,274 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-04-03 18:23:44,523 - INFO - Label 'Recalls' exists. ID: Label_3044993501888745018
+2025-04-03 18:23:44,679 - INFO - Label 'recalls_done' exists. ID: Label_2826557091744382759
+2025-04-03 18:23:45,021 - INFO - Extracted Email: 195fd6efe7dc4194 | Subject: Henkel Capital S.A. de C.V. Recalls Tec Italy Totale Shampoo Due to Potential Health Risk | Recall URL: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/henkel-capital-sa-de-cv-recalls-tec-italy-totale-shampoo-due-potential-health-risk?utm_medium=email&utm_source=govdelivery 
+2025-04-03 18:23:45,145 - INFO - HTML EXTRACTED DATA: 'message_id': 195fd6efe7dc4194, 'main_text': Summa..., 'image_urls': ['https://www.fda.gov/files/styles/recall_image_large/public/image_1_76.png?itok=GmQT52kp', 'https://www.fda.gov/files/styles/recall_image_large/public/image_2_51.png?itok=EnNpIMXX'] 
